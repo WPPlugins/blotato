@@ -1,0 +1,252 @@
+/* Blotato admin styles. */
+
+.blotato-as-settings .blotato-as-connected {
+	color: #00703c;
+	font-weight: 600;
+}
+
+.blotato-as-settings .blotato-as-inline-form {
+	display: inline-block;
+	margin-top: 8px;
+}
+
+.blotato-as-settings .blotato-as-privacy {
+	margin-top: 16px;
+}
+
+.blotato-as-settings .blotato-as-account-list {
+	list-style: disc;
+	margin-left: 20px;
+}
+
+.blotato-as-settings .blotato-as-post-type {
+	border-top: 1px solid #dcdcde;
+	margin-top: 16px;
+}
+
+#blotato .blotato-as-destinations {
+	margin: 0 0 12px;
+}
+
+#blotato .blotato-as-destinations label {
+	display: inline-block;
+	margin: 2px 0;
+}
+
+.blotato-as-log {
+	border-top: 1px solid #dcdcde;
+	margin-top: 12px;
+	padding-top: 8px;
+}
+
+.blotato-as-log ul {
+	margin: 6px 0 0;
+}
+
+.blotato-as-log li {
+	margin-bottom: 10px;
+	line-height: 1.5;
+}
+
+.blotato-as-log .blotato-as-time {
+	color: #646970;
+	font-size: 12px;
+}
+
+.blotato-as-status {
+	display: inline-block;
+	padding: 0 6px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	background: #f0f0f1;
+	color: #3c434a;
+}
+
+.blotato-as-status--published {
+	background: #edfaef;
+	color: #00703c;
+}
+
+.blotato-as-status--submitted,
+.blotato-as-status--retrying {
+	background: #fcf9e8;
+	color: #6b5900;
+}
+
+.blotato-as-status--failed {
+	background: #fcf0f1;
+	color: #b32d2e;
+}
+
+/* Posts, Posting times and Account pages. */
+
+.blotato-as-page .nav-tab-wrapper {
+	margin-bottom: 12px;
+}
+
+.blotato-as-page .blotato-as-filters {
+	margin: 12px 0;
+}
+
+.blotato-as-page .blotato-as-filters select,
+.blotato-as-page .blotato-as-filters input[type="search"] {
+	margin-right: 4px;
+	vertical-align: middle;
+}
+
+.blotato-as-table td {
+	vertical-align: top;
+}
+
+.blotato-as-table .blotato-as-actions {
+	white-space: nowrap;
+}
+
+.blotato-as-inline-form {
+	display: inline-block;
+}
+
+.blotato-as-status {
+	font-weight: 600;
+}
+
+.blotato-as-status-published {
+	color: #00703c;
+}
+
+.blotato-as-status-failed {
+	color: #b32d2e;
+}
+
+.blotato-as-page .blotato-as-pages {
+	margin-top: 12px;
+}
+
+.blotato-as-page .blotato-as-post-text {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	max-width: 640px;
+	padding: 12px 16px;
+}
+
+.blotato-as-page .blotato-as-day {
+	display: inline-block;
+	margin-right: 16px;
+}
+
+.blotato-as-page .blotato-as-targets label {
+	display: inline-block;
+	margin: 2px 0;
+}
+
+.blotato-as-page .blotato-as-facts th {
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+.blotato-as-page .blotato-as-facts td {
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+/* Inbox threads. */
+
+.blotato-as-page .blotato-as-thread {
+	max-width: 720px;
+}
+
+.blotato-as-page .blotato-as-message {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	margin: 0 80px 10px 0;
+	padding: 8px 12px;
+}
+
+.blotato-as-page .blotato-as-message p {
+	margin: 4px 0 0;
+}
+
+.blotato-as-page .blotato-as-message.blotato-as-reply {
+	margin-left: 32px;
+}
+
+.blotato-as-page .blotato-as-message.blotato-as-mine {
+	background: #f0f6fc;
+	border-color: #c5d9ed;
+	margin-left: 80px;
+	margin-right: 0;
+}
+
+/* Analytics, Create and DM automations. */
+
+.blotato-as-page .blotato-as-tiles {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 12px 0;
+}
+
+.blotato-as-page .blotato-as-tile {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	min-width: 120px;
+	padding: 12px 16px;
+}
+
+.blotato-as-page .blotato-as-tile-value {
+	display: block;
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.blotato-as-page .blotato-as-tile-label {
+	color: #50575e;
+}
+
+.blotato-as-page .blotato-as-list {
+	list-style: disc;
+	margin-left: 20px;
+}
+
+.blotato-as-page .blotato-as-list .blotato-as-inline-form {
+	margin-left: 8px;
+}
+
+.blotato-as-page .blotato-as-log-error {
+	color: #b32d2e;
+}
+
+.blotato-as-page .blotato-as-waiting .spinner {
+	float: none;
+	margin: 0 4px 0 0;
+}
+
+.blotato-as-page .blotato-as-templates label {
+	display: inline-block;
+	margin: 4px 0;
+}
+
+.blotato-as-page .blotato-as-visuals {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.blotato-as-page .blotato-as-visuals img,
+.blotato-as-page .blotato-as-visuals video {
+	border: 1px solid #dcdcde;
+	max-height: 240px;
+	max-width: 240px;
+}
+
+.blotato-as-page .blotato-as-button-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 8px 0 16px;
+}
